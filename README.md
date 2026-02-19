@@ -1,6 +1,6 @@
 #Example
 
 *first
-*second
+second
 
 **Bold**
